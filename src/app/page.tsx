@@ -8,6 +8,7 @@ import { NewArrivals } from "@/components/home/NewArrivals";
 import { TrustSignals } from "@/components/home/TrustSignals";
 import { CustomerReviews } from "@/components/home/CustomerReviews";
 import { Newsletter } from "@/components/home/Newsletter";
+import { BlogSection } from "@/components/home/BlogSection";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
         <NewArrivals />
         <TrustSignals />
         <CustomerReviews />
+        <BlogSection/>
         <Newsletter />
       </main>
 

@@ -1,8 +1,9 @@
 "use client";
 import { categories } from "@/lib/mock-data";
 import { Card } from "@heroui/react";
-import Link from "next/link";
 import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 export function Categories() {
   // Grid layout: [span, order]
@@ -29,10 +30,11 @@ export function Categories() {
         >
           <h2 className="text-4xl font-bold">หมวดหมู่สินค้า</h2>
           <Link
-            href="/categories"
-            className="text-sm text-default-600 hover:text-foreground transition-colors"
+            href="/blog"
+            className="text-sm font-medium text-primary hover:text-primary-600 transition-colors flex items-center gap-1 group"
           >
-            ดูทั้งหมด →
+            ดูทั้งหมด
+            <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
           </Link>
         </motion.div>
 

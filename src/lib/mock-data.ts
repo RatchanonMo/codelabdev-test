@@ -303,3 +303,72 @@ export const reviews = [
     date: "1 สัปดาห์ที่แล้ว",
   },
 ];
+
+export interface BlogPost {
+  id: string;
+  title: string;
+  titleEn: string;
+  excerpt: string;
+  content: string;
+  author: string;
+  date: string;
+  readTime: string;
+  category: string;
+  image: string;
+  featured?: boolean;
+}
+
+export const blogPosts: BlogPost[] = [
+  {
+    id: "1",
+    title: "MacBook M4 Max รุ่นใหม่ ประสิทธิภาพระดับตำนาน",
+    titleEn: "New MacBook M4 Max: Legendary Performance",
+    excerpt: "ทบทวนประสิทธิภาพของ MacBook M4 Max รุ่นล่าสุดที่มาพร้อมชิพประมวลผลรุ่นใหม่...",
+    content: "",
+    author: "ทีมงาน TechHub",
+    date: "15 ม.ค. 2026",
+    readTime: "8 นาที",
+    category: "รีวิว",
+    image: "https://www.macthai.com/wp-content/uploads/2025/10/A18-Pro-MacBook-Thumb.jpg",
+    featured: true,
+  },
+  {
+    id: "2",
+    title: "จัดเซ็ตเกมมิ่ง 2026 เริ่มต้นเท่าไหร่ดี?",
+    titleEn: "Gaming Setup 2026: How to Start?",
+    excerpt: "แนะนำการจัดเซ็ตเกมมิ่งสำหรับมือใหม่ ด้วยงบที่เหมาะสมเพื่อประสิทธิภาพสูงสุด...",
+    content: "",
+    author: "ทีมงาน TechHub",
+    date: "10 ม.ค. 2026",
+    readTime: "6 นาที",
+    category: "ไกด์",
+    image: "https://i.ytimg.com/vi/DuU7cXUuDxY/maxresdefault.jpg",
+    featured: false,
+  },
+  {
+    id: "3",
+    title: "เปรียบเทียบจอ Gaming 60Hz vs 144Hz",
+    titleEn: "60Hz vs 144Hz Gaming Monitor Comparison",
+    excerpt: "ควรเลือกจอภาพ 60Hz หรือ 144Hz? มาดูความแตกต่างและประโยชน์ในแต่ละสถานการณ์...",
+    content: "",
+    author: "ทีมงาน TechHub",
+    date: "5 ม.ค. 2026",
+    readTime: "5 นาที",
+    category: "เปรียบเทียบ",
+    image: "https://scontent.fbkk28-1.fna.fbcdn.net/v/t39.30808-6/480310755_4082255508654624_521465280078956127_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeF_n6PLGydVtDsBvcNyZEr30yOU16W9LIzTI5TXpb0sjAWSfnwgF8kp0x_SsfrqhDntbhfY85siFYpuiaGBGs84&_nc_ohc=ng0_0DxYyioQ7kNvwH2O5Gt&_nc_oc=Adq9QEY8Q3XhoZrXIE0fGzIzz-ljh2OgH9UC8J02TVzzSxcJhoYHZED9hvTZWWFC_a4&_nc_zt=23&_nc_ht=scontent.fbkk28-1.fna&_nc_gid=p4hKCIhHJ-8gFiBLAcwWrg&_nc_ss=7b2a8&oh=00_Af-4bD3AEkhmuYUXnGglG2mrghu3b3ne1C3YWaoRGtRD0g&oe=6A2B0219",
+    featured: false,
+  },
+  {
+    id: "4",
+    title: "5 คีย์บอร์ดเกมมิ่งยอดนิยมปี 2026",
+    titleEn: "Top 5 Popular Gaming Keyboards 2026",
+    excerpt: "รวบรวมคีย์บอร์ดเกมมิ่งที่ได้รับความนิยมสูงสุดในปี 2026 พร้อมจุดเด่นและราคา...",
+    content: "",
+    author: "ทีมงาน TechHub",
+    date: "1 ม.ค. 2026",
+    readTime: "7 นาที",
+    category: "Top 5",
+    image: "https://i.ytimg.com/vi/rkfogaoIFpU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDqau6h0tQTlQH73mYqRpSNZY-yFw",
+    featured: false,
+  },
+];

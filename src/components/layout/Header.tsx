@@ -49,7 +49,7 @@ export function Header() {
               <Input
                 placeholder="ค้นหาสินค้า เช่น MacBook, Gaming Mouse..."
                 variant="secondary"
-                className="bg-slate-100 focus:ring-2 focus:ring-primary-500 transition-all"
+                className="bg-gray-100 focus:ring-2 focus:ring-primary-500 transition-all"
               />
             </TextField>
           </div>
