@@ -15,9 +15,9 @@ export default function Home() {
       <Header />
 
       <main>
-        {/* <HeroSection /> */}
+        <HeroSection />
         <Categories />
-        <FlashSale />
+        {/* <FlashSale /> */}
         <BestSellers />
         <NewArrivals />
         <TrustSignals />

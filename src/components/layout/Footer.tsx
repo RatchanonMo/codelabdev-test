@@ -31,7 +31,7 @@ export function Footer() {
               />
               <span className="text-xl font-bold">klomm.</span>
             </Link>
-            <p className="text-sm text-default-600 mb-4">
+            <p className="text-sm text-gray-600 mb-4">
               ร้านค้าไอทีครบวงจรที่คุณไว้วางใจ
             </p>
             <div className="flex gap-3">
@@ -43,7 +43,7 @@ export function Footer() {
                 >
                   <Link
                     href={social.href}
-                    className="h-9 w-9 flex items-center justify-center rounded-full bg-default-200 hover:bg-default-300 transition-colors"
+                    className="h-9 w-9 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300 transition-colors"
                   >
                     <span className="text-sm">{social.icon}</span>
                   </Link>
@@ -60,7 +60,7 @@ export function Footer() {
             transition={{ duration: 0.5, delay: 0.1 }}
           >
             <h3 className="font-semibold mb-4">บริการลูกค้า</h3>
-            <ul className="space-y-2 text-sm text-default-600">
+            <ul className="space-y-2 text-sm text-gray-600">
               <li>
                 <Link
                   href="/help"
@@ -104,7 +104,7 @@ export function Footer() {
             transition={{ duration: 0.5, delay: 0.2 }}
           >
             <h3 className="font-semibold mb-4">เกี่ยวกับเรา</h3>
-            <ul className="space-y-2 text-sm text-default-600">
+            <ul className="space-y-2 text-sm text-gray-600">
               <li>
                 <Link
                   href="/about"
@@ -157,7 +157,7 @@ export function Footer() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.4 + i * 0.05 }}
                   whileHover={{ scale: 1.1, y: -2 }}
-                  className="h-8 bg-white rounded border border-border flex items-center justify-center text-xs font-medium text-default-600 cursor-pointer"
+                  className="h-8 bg-white rounded border border-border flex items-center justify-center text-xs font-medium text-gray-600 cursor-pointer"
                 >
                   {method}
                 </motion.div>
@@ -182,7 +182,7 @@ export function Footer() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.45 + i * 0.05 }}
                   whileHover={{ scale: 1.1, y: -2 }}
-                  className="h-8 bg-white rounded border border-border flex items-center justify-center text-xs font-medium text-default-600 cursor-pointer"
+                  className="h-8 bg-white rounded border border-border flex items-center justify-center text-xs font-medium text-gray-600 cursor-pointer"
                 >
                   {shipper}
                 </motion.div>
@@ -198,7 +198,7 @@ export function Footer() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.5 }}
-          className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-default-600"
+          className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-600"
         >
           <p>© 2024 Klomm. All rights reserved.</p>
           <p>ติดต่อ: 02-XXX-XXXX | Line: @Klomm | Email: support@klomm.co.th</p>

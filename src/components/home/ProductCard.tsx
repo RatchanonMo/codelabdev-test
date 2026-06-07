@@ -22,7 +22,7 @@ export function ProductCard({ product }: ProductCardProps) {
       transition={{ duration: 0.4 }}
     >
       <Link href={`/product/${product.id}`} className="space-y-3 block">
-        <Card className="bg-neutral-100 shadow-none overflow-hidden group transition-all duration-300 hover:-translate-y-2 ">
+        <Card className="bg-gray-100 shadow-none overflow-hidden group transition-all duration-300 hover:-translate-y-2 ">
           <div className="relative overflow-hidden bg-default-100 ">
             <motion.img
               src={product.image}

@@ -1,14 +1,17 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import Link from "next/link";
-import { Card, Button, Badge, ProgressBar } from "@heroui/react";
-import { Clock, ShoppingCart, Eye } from "lucide-react";
 import { products } from "@/lib/mock-data";
-import { formatPrice } from "@/lib/utils";
+import { Clock } from "lucide-react";
+import Link from "next/link";
+import { useEffect, useState } from "react";
+import { ProductCard } from "./ProductCard";
 
 export function FlashSale() {
-  const [timeLeft, setTimeLeft] = useState({ hours: 5, minutes: 23, seconds: 45 });
+  const [timeLeft, setTimeLeft] = useState({
+    hours: 5,
+    minutes: 23,
+    seconds: 45,
+  });
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -34,96 +37,64 @@ export function FlashSale() {
     return () => clearInterval(timer);
   }, []);
 
-  const flashSaleProducts = products.filter(p => p.badge === "sale").slice(0, 4);
+  const flashSaleProducts = products
+    .filter((p) => p.badge === "sale")
+    .slice(0, 3);
 
   const formatTime = (value: number) => value.toString().padStart(2, "0");
 
   return (
-    <section className="py-12 bg-foreground">
-      <div className="container mx-auto px-4">
+    <section className="max-w-11/12 mx-auto rounded-4xl py-10 px-20 bg-neutral-900">
+      <div className="">
         {/* Header */}
-        <div className="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
-          <div className="flex items-center gap-4">
-            <h2 className="text-3xl font-bold text-white">⚡ Flash Sale</h2>
-            <div className="flex items-center gap-2 bg-white/20 rounded-lg px-4 py-2">
-              <Clock className="h-5 w-5 text-white" />
-              <div className="flex gap-2 text-white font-mono font-bold">
-                <span className="bg-white/30 px-2 py-1 rounded">{formatTime(timeLeft.hours)}</span>
-                <span>:</span>
-                <span className="bg-white/30 px-2 py-1 rounded">{formatTime(timeLeft.minutes)}</span>
-                <span>:</span>
-                <span className="bg-white/30 px-2 py-1 rounded">{formatTime(timeLeft.seconds)}</span>
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between mb-10 gap-6">
+          <div className="space-y-2">
+            <h2 className="text-5xl font-black text-white tracking-tight">
+              ⚡ แฟลชเซล
+            </h2>
+            <p className="text-lg text-white/80">
+              ลดราคาพิเศษเพียงชั่วคราว • สินค้ามีจำนวนจำกัด
+            </p>
+          </div>
+          <div className="flex flex-col sm:flex-row items-center gap-4">
+            {/* Countdown */}
+            <div className="flex items-center gap-3 bg-white/10 backdrop-blur-md rounded-2xl px-5 py-3 border-2 border-white/30 shadow-xl">
+              <Clock className="h-6 w-6 text-white" strokeWidth={2.5} />
+              <div className="flex gap-2">
+                {[
+                  { value: timeLeft.hours, label: "ชม." },
+                  { value: timeLeft.minutes, label: "น." },
+                  { value: timeLeft.seconds, label: "วิ." },
+                ].map((item) => (
+                  <div key={item.label} className="flex flex-col items-center">
+                    <div className="bg-white/30 backdrop-blur-sm rounded-lg min-w-[60px] py-2 px-3 text-center">
+                      <span className="text-3xl font-black text-white font-mono">
+                        {formatTime(item.value)}
+                      </span>
+                    </div>
+                    <span className="text-[10px] text-white/70 mt-1 uppercase tracking-wider">
+                      {item.label}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
+            <Link
+              href="/flash-sale"
+              className="group relative inline-flex items-center gap-2 bg-white text-orange-600 px-6 py-3 rounded-full font-bold hover:bg-white/90 transition-all hover:scale-105 shadow-lg"
+            >
+              ดูทั้งหมด
+              <span className="group-hover:translate-x-1 transition-transform">
+                →
+              </span>
+            </Link>
           </div>
-          <Link href="/flash-sale" className="text-white hover:text-white/80 transition-colors">
-            ดูทั้งหมด →
-          </Link>
         </div>
 
         {/* Products */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {flashSaleProducts.map((product) => (
-            <Link key={product.id} href={`/product/${product.id}`} className="block">
-              <Card className="border-0 overflow-hidden group">
-                <div className="relative aspect-square overflow-hidden">
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                  />
-                  <Badge
-                    color="danger"
-                    className="absolute top-2 left-2 text-sm font-bold"
-                  >
-                    -{product.discount}%
-                  </Badge>
-                  <div className="absolute bottom-0 left-0 right-0 bg-linear-to-t from-black/60 to-transparent p-3">
-                    <div className="flex items-center gap-2 text-white text-xs">
-                      <Eye className="h-3 w-3" />
-                      <span>{Math.floor(Math.random() * 100) + 50} กำลังดู</span>
-                    </div>
-                  </div>
-                </div>
-                <Card.Content className="p-4 bg-white">
-                  <Card.Title className="font-medium text-sm line-clamp-2 mb-2 min-h-10">
-                    {product.name}
-                  </Card.Title>
-                  <div className="flex items-baseline gap-2 mb-2">
-                    <span className="text-lg font-bold text-danger-600">
-                      {formatPrice(product.price)}
-                    </span>
-                    <span className="text-sm text-default-400 line-through">
-                      {formatPrice(product.originalPrice!)}
-                    </span>
-                  </div>
-                  <ProgressBar
-                    value={(product.stock / 50) * 100}
-                    color="warning"
-                    size="sm"
-                    className="mb-2"
-                  >
-                    <ProgressBar.Track>
-                      <ProgressBar.Fill />
-                    </ProgressBar.Track>
-                  </ProgressBar>
-                  <p className="text-xs text-default-500">
-                    เหลือเพียง {product.stock} ชิ้น
-                  </p>
-                  <Button
-                    size="sm"
-                    variant="danger"
-                    className="w-full mt-3 font-medium"
-                    onPress={() => {
-                      console.log("Add to cart:", product.id);
-                    }}
-                  >
-                    <ShoppingCart className="h-4 w-4 mr-1" />
-                    หยิบใส่ตะกร้า
-                  </Button>
-                </Card.Content>
-              </Card>
-            </Link>
+            <ProductCard key={product.id} product={product} />
           ))}
         </div>
       </div>

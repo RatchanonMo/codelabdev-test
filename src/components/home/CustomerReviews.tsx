@@ -33,10 +33,10 @@ export function CustomerReviews() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
+              transition={{ duration: 0.2, delay: index * 0.1 }}
               whileHover={{ y: -5 }}
             >
-              <Card className="p-6 md:p-8 bg-neutral-50 hover:bg-neutral-100 transition-colors duration-300 rounded-3xl shadow-none h-full flex flex-col cursor-default">
+              <Card className="p-6 md:p-8 bg-gray-50 hover:bg-gray-100 transition-colors duration-150 rounded-3xl shadow-none h-full flex flex-col cursor-default">
                 {/* Review Header */}
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-3">
