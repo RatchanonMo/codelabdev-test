@@ -1,13 +1,31 @@
-"use client";
-import { useStore } from "@/stores/useStore";
-import { Button } from "@heroui/react";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
+import { HeroSection } from "@/components/home/HeroSection";
+import { Categories } from "@/components/home/Categories";
+import { FlashSale } from "@/components/home/FlashSale";
+import { BestSellers } from "@/components/home/BestSellers";
+import { NewArrivals } from "@/components/home/NewArrivals";
+import { TrustSignals } from "@/components/home/TrustSignals";
+import { CustomerReviews } from "@/components/home/CustomerReviews";
+import { Newsletter } from "@/components/home/Newsletter";
 
 export default function Home() {
-  const { count, inc } = useStore();
   return (
-    <div>
-      <Button color="primary" onPress={inc}>Increment</Button>
-      <p>Count: {count}</p>
-    </div>
+    <>
+      <Header />
+
+      <main>
+        {/* <HeroSection /> */}
+        <Categories />
+        <FlashSale />
+        <BestSellers />
+        <NewArrivals />
+        <TrustSignals />
+        <CustomerReviews />
+        <Newsletter />
+      </main>
+
+      <Footer />
+    </>
   );
 }
