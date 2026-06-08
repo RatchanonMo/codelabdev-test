@@ -9,6 +9,7 @@ import { TrustSignals } from "@/components/home/TrustSignals";
 import { CustomerReviews } from "@/components/home/CustomerReviews";
 import { Newsletter } from "@/components/home/Newsletter";
 import { BlogSection } from "@/components/home/BlogSection";
+import Brands from "@/components/home/Brands";
 
 export default function Home() {
   return (
@@ -17,11 +18,12 @@ export default function Home() {
 
       <main>
         <HeroSection />
+        {/* <TrustSignals /> */}
         <Categories />
         {/* <FlashSale /> */}
         <BestSellers />
         <NewArrivals />
-        <TrustSignals />
+        <Brands />
         <CustomerReviews />
         <BlogSection/>
         <Newsletter />

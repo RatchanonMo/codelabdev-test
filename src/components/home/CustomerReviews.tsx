@@ -7,7 +7,7 @@ import { Star } from "lucide-react";
 
 export function CustomerReviews() {
   return (
-    <section className="py-16 md:py-24 bg-white">
+    <section className="py-20 md:py-24 bg-white">
       <div className="max-w-9/12 mx-auto px-4">
         {/* Header */}
         <motion.div

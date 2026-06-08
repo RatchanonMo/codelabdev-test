@@ -23,24 +23,89 @@ export interface Category {
   icon: string;
   image: string;
   slug: string;
+  amount: number;
 }
 
 export const categories: Category[] = [
-  { id: "1", name: "โน๊ตบุ๊ค", nameEn: "Notebook", icon: "💻", image: "/images/categories/test.png", slug: "notebooks" },
-  { id: "2", name: "คอมพิวเตอร์", nameEn: "PC", icon: "🖥️", image: "/images/categories/pc.png", slug: "pcs" },
-  { id: "3", name: "จอภาพ", nameEn: "Monitor", icon: "📺", image: "/images/categories/monitor.png", slug: "monitors" },
-  { id: "4", name: "เมาส์", nameEn: "Mouse", icon: "🖱️", image: "/images/categories/mouse.png", slug: "mice" },
-  { id: "5", name: "คีย์บอร์ด", nameEn: "Keyboard", icon: "⌨️", image: "/images/categories/keyboard.png", slug: "keyboards" },
-  { id: "6", name: "หูฟัง", nameEn: "Headset", icon: "🎧", image: "/images/categories/headset.png", slug: "headsets" },
-  { id: "7", name: "เกมมิ่ง", nameEn: "Gaming", icon: "🎮", image: "/images/categories/gaming.png", slug: "gaming" },
-  { id: "8", name: "อื่นๆ", nameEn: "Accessories", icon: "🔌", image: "/images/categories/speaker.png", slug: "accessories" },
+  {
+    id: "1",
+    name: "โน๊ตบุ๊ค",
+    nameEn: "Notebook",
+    icon: "💻",
+    image: "/images/categories/test.png",
+    slug: "notebooks",
+    amount: 129,
+  },
+  {
+    id: "2",
+    name: "คอมพิวเตอร์",
+    nameEn: "PC",
+    icon: "🖥️",
+    image: "/images/categories/pc.png",
+    slug: "pcs",
+    amount: 89,
+  },
+  {
+    id: "3",
+    name: "จอภาพ",
+    nameEn: "Monitor",
+    icon: "📺",
+    image: "/images/categories/monitor.png",
+    slug: "monitors",
+    amount: 156,
+  },
+  {
+    id: "4",
+    name: "เมาส์",
+    nameEn: "Mouse",
+    icon: "🖱️",
+    image: "/images/categories/mouse.png",
+    slug: "mice",
+    amount: 200,
+  },
+  {
+    id: "5",
+    name: "คีย์บอร์ด",
+    nameEn: "Keyboard",
+    icon: "⌨️",
+    image: "/images/categories/keyboard.png",
+    slug: "keyboards",
+    amount: 150,
+  },
+  {
+    id: "6",
+    name: "หูฟัง",
+    nameEn: "Headset",
+    icon: "🎧",
+    image: "/images/categories/headset.png",
+    slug: "headsets",
+    amount: 180,
+  },
+  {
+    id: "7",
+    name: "เกมมิ่ง",
+    nameEn: "Gaming",
+    icon: "🎮",
+    image: "/images/categories/gaming.png",
+    slug: "gaming", 
+    amount: 95,
+  },
+  {
+    id: "8",
+    name: "อื่นๆ",
+    nameEn: "Accessories",
+    icon: "🔌",
+    image: "/images/categories/speaker.png",
+    slug: "accessories",
+    amount: 120,
+  },
 ];
 
 export const products: Product[] = [
   // Flash Sale Products
   {
     id: "fs1",
-    name: "MacBook Air M3 13\" 8GB/256GB",
+    name: 'MacBook Air M3 13" 8GB/256GB',
     brand: "Apple",
     price: 36900,
     originalPrice: 42900,
@@ -101,7 +166,7 @@ export const products: Product[] = [
   // Best Sellers
   {
     id: "bs1",
-    name: "MacBook Pro 14\" M3 Pro",
+    name: 'MacBook Pro 14" M3 Pro',
     brand: "Apple",
     price: 59900,
     image: "/images/categories/macbook.png",
@@ -114,7 +179,7 @@ export const products: Product[] = [
   },
   {
     id: "bs2",
-    name: "LG UltraGear 27\" 165Hz Gaming Monitor",
+    name: 'LG UltraGear 27" 165Hz Gaming Monitor',
     brand: "LG",
     price: 8900,
     image: "/images/products/lg-monitor.png",
@@ -154,7 +219,7 @@ export const products: Product[] = [
   // New Arrivals
   {
     id: "na1",
-    name: "MacBook Pro 16\" M4 Max",
+    name: 'MacBook Pro 16" M4 Max',
     brand: "Apple",
     price: 129000,
     image: "/images/products/macbook-m4.png",
@@ -207,14 +272,46 @@ export const products: Product[] = [
 ];
 
 export const brands = [
-  { id: "1", name: "Apple", logo: "/images/brands/apple.png" },
-  { id: "2", name: "ASUS", logo: "/images/brands/asus.png" },
-  { id: "3", name: "Dell", logo: "/images/brands/dell.png" },
-  { id: "4", name: "Samsung", logo: "/images/brands/samsung.png" },
-  { id: "5", name: "LG", logo: "/images/brands/lg.png" },
-  { id: "6", name: "Logitech", logo: "/images/brands/logitech.png" },
-  { id: "7", name: "Razer", logo: "/images/brands/razer.png" },
-  { id: "8", name: "Corsair", logo: "/images/brands/corsair.png" },
+  {
+    id: "1",
+    name: "Apple",
+    logo: "https://api.iconify.design/simple-icons:apple.svg",
+  },
+  {
+    id: "2",
+    name: "ASUS",
+    logo: "https://api.iconify.design/simple-icons:asus.svg",
+  },
+  {
+    id: "3",
+    name: "Dell",
+    logo: "https://api.iconify.design/simple-icons:dell.svg",
+  },
+  {
+    id: "4",
+    name: "Samsung",
+    logo: "https://api.iconify.design/simple-icons:samsung.svg",
+  },
+  {
+    id: "5",
+    name: "LG",
+    logo: "https://api.iconify.design/simple-icons:lg.svg",
+  },
+  {
+    id: "6",
+    name: "Logitech",
+    logo: "https://api.iconify.design/simple-icons:logitech.svg",
+  },
+  {
+    id: "7",
+    name: "Razer",
+    logo: "https://api.iconify.design/simple-icons:razer.svg",
+  },
+  {
+    id: "8",
+    name: "Corsair",
+    logo: "https://api.iconify.design/simple-icons:corsair.svg",
+  },
 ];
 
 export const trustSignals = [
@@ -250,7 +347,8 @@ export const heroBanners = [
     title: "MacBook M4 Series",
     subtitle: "ประสิทธิภาพระดับตำนาน",
     description: "เปิดตัวครั้งแรกในไทย พร้อมโปรโมชั่นพิเศษ",
-    image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=1200",
+    image:
+      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=1200",
     cta: "ดูรายละเอียด",
     link: "/promotions/macbook-m4",
   },
@@ -259,7 +357,8 @@ export const heroBanners = [
     title: "Gaming Setup Complete",
     subtitle: "จัดเซ็ตเกมมิ่งครบเซ็ต",
     description: "เริ่มต้นเพียง 25,000 บาท พร้อมจัดส่งฟรี",
-    image: "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=1200",
+    image:
+      "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=1200",
     cta: "เริ่มเลย",
     link: "/promotions/gaming-setup",
   },
@@ -268,7 +367,8 @@ export const heroBanners = [
     title: "Work from Home",
     subtitle: "อุปกรณ์ WFH ครบวงจร",
     description: "เลือกซื้ออุปกรณ์ทำงานที่บ้าน ราคาพิเศษ",
-    image: "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=1200",
+    image:
+      "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=1200",
     cta: "ช้อปเลย",
     link: "/promotions/wfh",
   },
@@ -278,7 +378,7 @@ export const reviews = [
   {
     id: "1",
     user: "สมชาย วิริยะ",
-    product: "MacBook Pro 14\" M3 Pro",
+    product: 'MacBook Pro 14" M3 Pro',
     rating: 5,
     content: "ส่งไวมาก สินค้าใหม่ ประกันศูนย์ไทย ราคาดีมากครับ",
     image: "/images/products/macbook-m4.png",
@@ -323,20 +423,23 @@ export const blogPosts: BlogPost[] = [
     id: "1",
     title: "MacBook M4 Max รุ่นใหม่ ประสิทธิภาพระดับตำนาน",
     titleEn: "New MacBook M4 Max: Legendary Performance",
-    excerpt: "ทบทวนประสิทธิภาพของ MacBook M4 Max รุ่นล่าสุดที่มาพร้อมชิพประมวลผลรุ่นใหม่...",
+    excerpt:
+      "ทบทวนประสิทธิภาพของ MacBook M4 Max รุ่นล่าสุดที่มาพร้อมชิพประมวลผลรุ่นใหม่...",
     content: "",
     author: "ทีมงาน TechHub",
     date: "15 ม.ค. 2026",
     readTime: "8 นาที",
     category: "รีวิว",
-    image: "https://www.macthai.com/wp-content/uploads/2025/10/A18-Pro-MacBook-Thumb.jpg",
+    image:
+      "https://www.macthai.com/wp-content/uploads/2025/10/A18-Pro-MacBook-Thumb.jpg",
     featured: true,
   },
   {
     id: "2",
     title: "จัดเซ็ตเกมมิ่ง 2026 เริ่มต้นเท่าไหร่ดี?",
     titleEn: "Gaming Setup 2026: How to Start?",
-    excerpt: "แนะนำการจัดเซ็ตเกมมิ่งสำหรับมือใหม่ ด้วยงบที่เหมาะสมเพื่อประสิทธิภาพสูงสุด...",
+    excerpt:
+      "แนะนำการจัดเซ็ตเกมมิ่งสำหรับมือใหม่ ด้วยงบที่เหมาะสมเพื่อประสิทธิภาพสูงสุด...",
     content: "",
     author: "ทีมงาน TechHub",
     date: "10 ม.ค. 2026",
@@ -349,26 +452,30 @@ export const blogPosts: BlogPost[] = [
     id: "3",
     title: "เปรียบเทียบจอ Gaming 60Hz vs 144Hz",
     titleEn: "60Hz vs 144Hz Gaming Monitor Comparison",
-    excerpt: "ควรเลือกจอภาพ 60Hz หรือ 144Hz? มาดูความแตกต่างและประโยชน์ในแต่ละสถานการณ์...",
+    excerpt:
+      "ควรเลือกจอภาพ 60Hz หรือ 144Hz? มาดูความแตกต่างและประโยชน์ในแต่ละสถานการณ์...",
     content: "",
     author: "ทีมงาน TechHub",
     date: "5 ม.ค. 2026",
     readTime: "5 นาที",
     category: "เปรียบเทียบ",
-    image: "https://scontent.fbkk28-1.fna.fbcdn.net/v/t39.30808-6/480310755_4082255508654624_521465280078956127_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeF_n6PLGydVtDsBvcNyZEr30yOU16W9LIzTI5TXpb0sjAWSfnwgF8kp0x_SsfrqhDntbhfY85siFYpuiaGBGs84&_nc_ohc=ng0_0DxYyioQ7kNvwH2O5Gt&_nc_oc=Adq9QEY8Q3XhoZrXIE0fGzIzz-ljh2OgH9UC8J02TVzzSxcJhoYHZED9hvTZWWFC_a4&_nc_zt=23&_nc_ht=scontent.fbkk28-1.fna&_nc_gid=p4hKCIhHJ-8gFiBLAcwWrg&_nc_ss=7b2a8&oh=00_Af-4bD3AEkhmuYUXnGglG2mrghu3b3ne1C3YWaoRGtRD0g&oe=6A2B0219",
+    image:
+      "https://scontent.fbkk28-1.fna.fbcdn.net/v/t39.30808-6/480310755_4082255508654624_521465280078956127_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=100&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeF_n6PLGydVtDsBvcNyZEr30yOU16W9LIzTI5TXpb0sjAWSfnwgF8kp0x_SsfrqhDntbhfY85siFYpuiaGBGs84&_nc_ohc=ng0_0DxYyioQ7kNvwH2O5Gt&_nc_oc=Adq9QEY8Q3XhoZrXIE0fGzIzz-ljh2OgH9UC8J02TVzzSxcJhoYHZED9hvTZWWFC_a4&_nc_zt=23&_nc_ht=scontent.fbkk28-1.fna&_nc_gid=p4hKCIhHJ-8gFiBLAcwWrg&_nc_ss=7b2a8&oh=00_Af-4bD3AEkhmuYUXnGglG2mrghu3b3ne1C3YWaoRGtRD0g&oe=6A2B0219",
     featured: false,
   },
   {
     id: "4",
     title: "5 คีย์บอร์ดเกมมิ่งยอดนิยมปี 2026",
     titleEn: "Top 5 Popular Gaming Keyboards 2026",
-    excerpt: "รวบรวมคีย์บอร์ดเกมมิ่งที่ได้รับความนิยมสูงสุดในปี 2026 พร้อมจุดเด่นและราคา...",
+    excerpt:
+      "รวบรวมคีย์บอร์ดเกมมิ่งที่ได้รับความนิยมสูงสุดในปี 2026 พร้อมจุดเด่นและราคา...",
     content: "",
     author: "ทีมงาน TechHub",
     date: "1 ม.ค. 2026",
     readTime: "7 นาที",
     category: "Top 5",
-    image: "https://i.ytimg.com/vi/rkfogaoIFpU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDqau6h0tQTlQH73mYqRpSNZY-yFw",
+    image:
+      "https://i.ytimg.com/vi/rkfogaoIFpU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDqau6h0tQTlQH73mYqRpSNZY-yFw",
     featured: false,
   },
 ];

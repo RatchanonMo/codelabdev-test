@@ -1,6 +1,6 @@
 "use client";
 import { categories } from "@/lib/mock-data";
-import { Card } from "@heroui/react";
+import { Card, Chip } from "@heroui/react";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
@@ -19,7 +19,7 @@ export function Categories() {
   ];
 
   return (
-    <section className="py-12">
+    <section className="py-20">
       <div className="max-w-9/12 mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -54,9 +54,15 @@ export function Categories() {
                   className={span === 2 ? "col-span-2" : ""}
                 >
                   <Card className="group p-0 rounded-3xl flex bg-gray-100 h-full flex-col shadow-none gap-2 transition-all duration-300 hover:-translate-y-2 min-h-60">
-                    <Card.Title className="absolute top-10 left-10 text-2xl font-medium text-foreground z-10 group-hover:scale-110 transition-transform duration-300">
-                      {category.name}
+                    <Card.Title className="absolute top-10 left-10 z-10 group-hover:scale-110 transition-transform duration-300">
+                      <p className="text-2xl font-semibold text-foreground ">
+                        {category.name}
+                      </p>
+                      <Chip className="bg-foreground text-white">
+                        {category.amount} สินค้า
+                      </Chip>
                     </Card.Title>
+
                     <img
                       alt={category.name}
                       aria-hidden="true"

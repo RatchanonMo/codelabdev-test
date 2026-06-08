@@ -1,21 +1,73 @@
 "use client";
 
+const heroImages = [
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/A1-375x375_1.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "Product 1",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B2-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "Product 2",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-C1-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "Product 3",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/C3-775x375_1.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "Product 6",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/C2-375x375_1.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "Product 4",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-A3-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "Product 5",
+  },
+];
+
 export function HeroSection() {
   return (
-    <section className="h-[70dvh] flex flex-col justify-center items-center rounded-4xl px-7">
-      {/* <h1 className="text-6xl font-bold text-center">
-        ค้นพบเทคโนโลยี
+    <section className="min-h-[70dvh] relative flex flex-col justify-center items-center gap-10 px-7 py-16">
+      {/* Logo */}
+      <div className="flex items-center gap-2">
+        <img
+          src="/images/logo.png"
+          alt="Klomm Logo 1"
+          className="h-10 w-10 object-contain"
+        />
+        <span className="text-xl font-bold text-foreground">klomm.</span>
+      </div>
+
+      {/* Title */}
+      <h1 className="text-5xl md:text-6xl font-bold text-center">
+        ช้อปปิ้งอุปกรณ์อิเล็กทรอนิกส์
         <br />
-        ที่คุณต้องการ
+        คุณภาพสูงในราคาที่ดีที่สุด
       </h1>
-      <p className="text-xl text-center mt-4 text-gray-600">
-        ช้อปปิ้งอุปกรณ์อิเล็กทรอนิกส์คุณภาพสูงในราคาที่ดีที่สุด
-      </p> */}
-      <img
-        src="https://cdn.mercular.com/images/homepage/sections/8/spaces/11/1778126925903_ARD-GP-69-05-008-Banner%20B%20Mercular%20HUAWEI,%20Marshall,%20HyperX,%20Logitech-02_0.jpg"
-        className="w-full h-full object-cover rounded-4xl"
-        alt=""
+
+      {/* Image Grid */}
+      <div className="flex gap-3 w-full max-w-10/12">
+        {heroImages.map((image, index) => (
+          <div key={index} className=" rounded-4xl overflow-hidden bg-gray-100">
+            <img
+              src={image.src}
+              alt={image.alt}
+              className="w-full h-full object-cover"
+            />
+          </div>
+        ))}
+      </div>
+
+      {/* <img
+        src="/images/hero/marshall.png"
+        className="w-1/5 absolute top-10 right-10 rotate-15"
       />
+       <img
+        src="/images/hero/switch.png"
+        className="w-1/6 absolute top-40 left-40 rotate-30"
+      /> */}
     </section>
   );
 }

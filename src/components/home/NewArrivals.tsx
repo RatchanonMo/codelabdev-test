@@ -7,7 +7,7 @@ export function NewArrivals() {
   const newArrivals = products.filter((p) => p.badge === "new");
 
   return (
-    <section className="py-12">
+    <section className="py-20">
       <div className="max-w-9/12 mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>

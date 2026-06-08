@@ -7,7 +7,7 @@ export function BestSellers() {
   const bestSellers = products.filter((p) => p.badge === "best-seller");
 
   return (
-    <section className="py-12 bg-default-50">
+    <section className="py-20 bg-default-50">
       <div className="max-w-9/12 mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>

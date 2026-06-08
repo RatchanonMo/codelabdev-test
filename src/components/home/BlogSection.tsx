@@ -11,13 +11,13 @@ export function BlogSection() {
   const regularPosts = blogPosts.filter((post) => !post.featured).slice(0, 3);
 
   return (
-    <section className="py-12 bg-default-50">
+    <section className="py-20 bg-default-50">
       <div className="max-w-9/12 mx-auto px-4">
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-3">
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10">
-              <BookOpen className="h-5 w-5 text-primary" />
+              <BookOpen className="size-7 text-primary" />
             </div>
             <div>
               <h2 className="text-4xl font-bold">บทความแนะนำ</h2>
