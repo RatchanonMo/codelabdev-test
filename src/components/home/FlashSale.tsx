@@ -1,7 +1,7 @@
 "use client";
 
 import { products } from "@/lib/mock-data";
-import { Clock, Bolt } from "lucide-react";
+import { Clock, Bolt, Zap } from "lucide-react";
 import { useEffect, useState } from "react";
 import { ProductCard } from "./ProductCard";
 
@@ -43,13 +43,13 @@ export function FlashSale() {
   const formatTime = (value: number) => value.toString().padStart(2, "0");
 
   return (
-    <section className="max-w-11/12 mx-auto rounded-4xl p-20 bg-neutral-900">
+    <section className="lg:max-w-11/12 mx-auto rounded-4xl p-20 bg-neutral-900">
       <div>
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between mb-10 gap-6">
           <div className="flex items-center gap-3">
-            <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10">
-              <Bolt className="h-6 w-6 text-primary" />
+            <div className="flex items-center justify-center w-12 h-12 rounded-full">
+              <Zap className="h-6 w-6 text-white" />
             </div>
             <div className="space-y-2">
               <h2 className="text-4xl font-bold text-white">

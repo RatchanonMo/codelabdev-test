@@ -11,7 +11,7 @@ export function BlogSection() {
 
   return (
     <section className="py-20 bg-default-50">
-      <div className="max-w-9/12 mx-auto px-4">
+      <div className="lg:max-w-9/12 mx-auto px-4">
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-3">

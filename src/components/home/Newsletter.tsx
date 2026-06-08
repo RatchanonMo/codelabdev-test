@@ -1,9 +1,9 @@
 "use client";
 
 import { Button, Input, Label, TextField } from "@heroui/react";
+import { motion } from "framer-motion";
 import { Mail, Send } from "lucide-react";
 import { useState } from "react";
-import { motion } from "framer-motion";
 
 export function Newsletter() {
   const [email, setEmail] = useState("");
@@ -15,13 +15,13 @@ export function Newsletter() {
   };
 
   return (
-    <section className="py-20">
+    <section className="py-20 px-4">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
-        className="max-w-9/12 text-center bg-black rounded-4xl mx-auto py-16 relative overflow-hidden"
+        className="lg:max-w-9/12 px-5 text-center bg-black rounded-4xl mx-auto py-16 relative overflow-hidden"
       >
         {/* Background decoration */}
         <div className="absolute inset-0 opacity-10">
@@ -37,9 +37,9 @@ export function Newsletter() {
             transition={{ duration: 0.5, delay: 0.2, type: "spring" }}
             className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white/20 mb-6"
           >
-            <Mail className="h-8 w-8 text-white" />
+            <Mail className="size-7 text-white" />
           </motion.div>
-          <h2 className="text-4xl font-bold text-white mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             รับข่าวสารและโปรโมชั่นพิเศษ
           </h2>
           <p className="text-white/80 mb-8">

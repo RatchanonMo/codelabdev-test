@@ -479,3 +479,18 @@ export const blogPosts: BlogPost[] = [
     featured: false,
   },
 ];
+
+export const heroImages = [
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B4-775x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "สินค้าไอทีรุ่นใหม่ล่าสุด ราคาพิเศษ",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/C3-775x375_1.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "อุปกรณ์เกมมิ่งครบเซ็ต สำหรับ gamers",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-A2-775x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "จอภาพ Gaming ขนาดใหญ่ ความคมชัดสูง",
+  },
+];

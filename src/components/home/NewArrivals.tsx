@@ -7,11 +7,11 @@ export function NewArrivals() {
 
   return (
     <section className="py-12">
-      <div className="max-w-9/12 mx-auto px-4">
+      <div className="lg:max-w-9/12 mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-3">
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10">
-              <Sparkles className="h-5 w-5 text-primary" />
+              <Sparkles className="size-7 text-primary" />
             </div>
             <div>
               <h2 className="text-4xl font-bold">สินค้ามาใหม่</h2>

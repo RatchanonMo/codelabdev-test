@@ -8,7 +8,7 @@ import { Star } from "lucide-react";
 export function CustomerReviews() {
   return (
     <section className="py-20 md:py-24 bg-white">
-      <div className="max-w-9/12 mx-auto px-4">
+      <div className="lg:max-w-9/12 mx-auto px-4">
         {/* Header */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}

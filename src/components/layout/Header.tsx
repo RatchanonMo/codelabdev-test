@@ -1,10 +1,10 @@
 "use client";
 
 import { Badge, Button, Dropdown, Input, TextField } from "@heroui/react";
+import { motion } from "framer-motion";
 import { Heart, Menu, ShoppingCart, User } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import { motion } from "framer-motion";
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -26,7 +26,7 @@ export function Header() {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5, ease: [0.4, 0, 0.2, 1] }}
-      className="sticky w-1/2 mx-auto top-5 rounded-3xl z-50 bg-white shadow-md"
+      className="sticky w-3/4 md:w-1/2 mx-auto top-5 rounded-3xl z-50 bg-white shadow-md"
     >
       {/* Main Header */}
       <div className="container mx-auto px-4">
@@ -66,8 +66,11 @@ export function Header() {
               <Menu className="h-5 w-5" />
             </Button>
 
-            <Badge.Anchor>
-              <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.95 }}>
+            <Badge.Anchor className="hidden md:block">
+              <motion.div
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
                 <Button isIconOnly variant="ghost" size="lg">
                   <Heart className="h-5 w-5" />
                 </Button>
@@ -77,8 +80,11 @@ export function Header() {
               </Badge>
             </Badge.Anchor>
 
-            <Badge.Anchor>
-              <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.95 }}>
+            <Badge.Anchor >
+              <motion.div
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
                 <Button isIconOnly variant="ghost" size="lg">
                   <ShoppingCart className="h-5 w-5" />
                 </Button>
@@ -88,8 +94,11 @@ export function Header() {
               </Badge>
             </Badge.Anchor>
 
-            <Dropdown>
-              <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.95 }}>
+            <Dropdown className="hidden md:block">
+              <motion.div
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+              >
                 <Button isIconOnly variant="ghost" size="lg">
                   <User className="h-5 w-5" />
                 </Button>

@@ -33,7 +33,7 @@ export default function Home() {
           </section>
 
           <section id="flash-sale" aria-label="แฟลชเซล">
-            <FlashSale />
+            {/* <FlashSale /> */}
           </section>
 
           <section id="bestsellers" aria-label="สินค้าขายดี">

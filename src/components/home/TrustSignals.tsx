@@ -32,12 +32,12 @@ const trustSignals = [
 export function TrustSignals() {
   return (
     <section className="py-12 bg-white border-y border-gray-200">
-      <div className="max-w-9/12 mx-auto px-4">
+      <div className="lg:max-w-9/12 mx-auto px-4">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {trustSignals.map((signal) => (
             <div key={signal.id} className="flex flex-col items-center text-center gap-3">
               <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10">
-                <signal.icon className="h-6 w-6 text-primary" />
+                <signal.icon className="size-7 text-primary" />
               </div>
               <div>
                 <p className="font-semibold text-base text-foreground">

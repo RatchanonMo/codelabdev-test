@@ -35,7 +35,7 @@ export function Footer() {
 
   return (
     <footer className="bg-white">
-      <div className="max-w-9/12 mx-auto px-4 py-12">
+      <div className="lg:max-w-9/12 mx-auto px-4 py-12">
         <div className="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
           {/* Brand */}
           <motion.div
