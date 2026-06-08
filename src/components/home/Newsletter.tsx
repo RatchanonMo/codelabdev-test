@@ -15,7 +15,7 @@ export function Newsletter() {
   };
 
   return (
-    <section className="py-20 px-4">
+    <section id="newsletter" aria-label="สมัครรับจดหมายข่าว" className="py-20 px-4">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}

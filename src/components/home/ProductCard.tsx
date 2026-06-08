@@ -2,8 +2,8 @@
 import { Product } from "@/lib/mock-data";
 import { formatPrice } from "@/lib/utils";
 import { Button, Card, Chip } from "@heroui/react";
-import { Heart, ShoppingCart, Star } from "lucide-react";
 import { motion } from "framer-motion";
+import { Heart, ShoppingCart } from "lucide-react";
 import { useState } from "react";
 
 interface ProductCardProps {
@@ -32,7 +32,7 @@ export function ProductCard({ product }: ProductCardProps) {
             />
 
             {/* Badges */}
-            <div className="absolute top-3 left-3 flex gap-2">
+            <div className="absolute top-1 left-1 lg:top-3 lg:left-3 flex gap-2">
               {product.badge === "new" && (
                 <Chip className="text-xs font-semibold bg-yellow-500 text-white">
                   มาใหม่
@@ -56,28 +56,29 @@ export function ProductCard({ product }: ProductCardProps) {
                 setIsWishlisted(!isWishlisted);
                 console.log("Add to wishlist:", product.id);
               }}
-              className="absolute top-3 right-3 size-10 flex items-center justify-center rounded-full bg-white/90 hover:bg-white shadow-md z-10"
+              className="absolute top-1 right-1 lg:top-3 lg:right-3 size-10 flex items-center justify-center rounded-full bg-white/90 hover:bg-white shadow-md z-10"
               whileTap={{ scale: 0.9 }}
               whileHover={{ scale: 1.1 }}
             >
               <Heart
                 className={`h-5 w-5 transition-colors duration-300 ${
-                  isWishlisted ? "fill-danger-500 text-danger-500" : "text-default-600"
+                  isWishlisted
+                    ? "fill-rose-500 text-rose-500"
+                    : "text-foreground"
                 }`}
               />
             </motion.button>
-
           </div>
         </Card>
 
         <div className="flex justify-between items-start gap-3">
           <div className="flex-1">
-            <p className="text-base font-medium text-foreground line-clamp-2">
+            <p className="text-base font-medium  line-clamp-2">
               {product.name}
             </p>
             {/* Price */}
             <div className="flex items-baseline gap-2 mt-1">
-              <span className="text-lg font-bold text-foreground">
+              <span className="text-lg font-bold ">
                 {formatPrice(product.price)}
               </span>
               {product.originalPrice && (
@@ -88,7 +89,11 @@ export function ProductCard({ product }: ProductCardProps) {
             </div>
           </div>
           <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.95 }}>
-            <Button isIconOnly size="lg" className="bg-foreground text-white rounded-full size-12">
+            <Button
+              isIconOnly
+              size="lg"
+              className="bg-foreground text-white rounded-full size-12"
+            >
               <ShoppingCart className="h-4 w-4" />
             </Button>
           </motion.div>

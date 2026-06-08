@@ -7,7 +7,7 @@ import { Star } from "lucide-react";
 
 export function CustomerReviews() {
   return (
-    <section className="py-20 md:py-24 bg-white">
+    <section id="reviews" aria-label="รีวิวลูกค้า" className="py-20 md:py-24 bg-white">
       <div className="lg:max-w-9/12 mx-auto px-4">
         {/* Header */}
         <motion.div
@@ -57,8 +57,8 @@ export function CustomerReviews() {
                 </div>
 
                 {/* Review Content */}
-                <Card.Content className="text-sm md:text-base text-default-700 mb-6 flex-1">
-                  "{review.content}"
+                <Card.Content className="text-base md:text-base text-default-700 mb-6 flex-1">
+                  {review.content}
                 </Card.Content>
 
                 {/* Reviewed Product */}

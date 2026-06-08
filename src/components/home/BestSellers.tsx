@@ -6,7 +6,7 @@ export function BestSellers() {
   const bestSellers = products.filter((p) => p.badge === "best-seller");
 
   return (
-    <section className="py-12 bg-default-50">
+    <section id="bestsellers" aria-label="สินค้าขายดี" className="py-12 bg-default-50">
       <div className="lg:max-w-9/12 mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-3">

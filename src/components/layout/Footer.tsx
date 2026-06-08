@@ -13,10 +13,26 @@ import {
 
 export function Footer() {
   const socialLinks = [
-    { name: "Facebook", icon: "f", href: "#" },
-    { name: "Twitter", icon: "𝕏", href: "#" },
-    { name: "LinkedIn", icon: "in", href: "#" },
-    { name: "YouTube", icon: "yt", href: "#" },
+    {
+      name: "Facebook",
+      logo: "https://api.iconify.design/simple-icons:facebook.svg",
+      href: "#",
+    },
+    {
+      name: "LINE",
+      logo: "https://api.iconify.design/simple-icons:line.svg",
+      href: "#",
+    },
+    {
+      name: "Instagram",
+      logo: "https://api.iconify.design/simple-icons:instagram.svg",
+      href: "#",
+    },
+    {
+      name: "TikTok",
+      logo: "https://api.iconify.design/simple-icons:tiktok.svg",
+      href: "#",
+    },
   ];
 
   const customerService = [
@@ -67,7 +83,11 @@ export function Footer() {
                     href={social.href}
                     className="h-9 w-9 flex items-center justify-center rounded-full bg-gray-200 hover:bg-gray-300 transition-colors"
                   >
-                    <span className="text-sm">{social.icon}</span>
+                    <img
+                      src={social.logo}
+                      alt={social.name}
+                      className="size-4"
+                    />
                   </Link>
                 </motion.div>
               ))}

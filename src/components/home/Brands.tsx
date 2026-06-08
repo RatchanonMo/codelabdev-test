@@ -8,7 +8,7 @@ export default function Brands() {
   const duplicatedBrands = [...brands, ...brands, ...brands];
 
   return (
-    <section className="py-12 overflow-hidden">
+    <section id="brands" aria-label="แบรนด์ที่เรานำเสนอ" className="py-12 overflow-hidden">
       <div className="mb-8 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-2">แบรนด์ที่เรานำเสนอ</h2>
         <p className="text-default-600 text-base md:text-lg">ค้นพบสินค้าจากแบรนด์ชั้นนำระดับโลก</p>

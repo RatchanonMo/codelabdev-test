@@ -1,8 +1,44 @@
 "use client";
 
-import { heroImages } from "@/lib/mock-data";
+import { heroImages, heroSquareBanners } from "@/lib/mock-data";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useState } from "react";
+
+function AnimatedTextLoop() {
+  const [currentTextIndex, setCurrentTextIndex] = useState(0);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+
+  const texts = [
+    "คุณภาพสูงในราคาที่ดีที่สุด",
+    "สินค้ามาตรฐาน รับประกันแท้",
+    "บริการดีเยี่ยม จัดส่งรวดเร็ว",
+    "อุปกรณ์ไอที สินค้าไลฟ์สไตล์",
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setIsTransitioning(true);
+      setTimeout(() => {
+        setCurrentTextIndex((prev) => (prev + 1) % texts.length);
+        setIsTransitioning(false);
+      }, 300);
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  return (
+    <span
+      className={`inline-block transition-all duration-300 ${
+        isTransitioning
+          ? "opacity-0 -translate-y-2"
+          : "opacity-100 translate-y-0"
+      }`}
+    >
+      {texts[currentTextIndex]}
+    </span>
+  );
+}
 
 export function HeroSection() {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -27,14 +63,18 @@ export function HeroSection() {
   useEffect(() => {
     const timer = setInterval(() => {
       nextSlide();
-    }, 5000);
+    }, 10000);
     return () => clearInterval(timer);
   }, [nextSlide]);
 
   return (
-    <section className="min-h-[70dvh] relative flex flex-col justify-center items-center gap-10 px-4 py-16">
+    <section
+      id="hero"
+      aria-label="hero section"
+      className="min-h-[50dvh] lg:min-h-[70dvh] relative flex flex-col justify-center items-center gap-10 px-4 py-16"
+    >
       {/* Logo */}
-      <div className="flex items-center gap-2">
+      <div className="hidden lg:flex items-center gap-2">
         <img
           src="/images/logo.png"
           alt="Klomm Logo"
@@ -44,14 +84,13 @@ export function HeroSection() {
       </div>
 
       {/* Title */}
-      <h1 className="text-5xl md:text-6xl font-bold text-center">
-        ช้อปปิ้งอุปกรณ์อิเล็กทรอนิกส์
-        <br />
-        คุณภาพสูงในราคาที่ดีที่สุด
+      <h1 className="text-5xl md:text-6xl font-bold text-center max-w-3xl">
+        ช้อปปิ้งอุปกรณ์อิเล็กทรอนิกส์คุณภาพสูงใน
+        <span className="text-blue-500">ราคาที่ดีที่สุด</span>
       </h1>
 
       {/* Carousel */}
-      <div className="relative w-full lg:max-w-10/12 mx-auto">
+      <div className="relative space-y-5 w-full lg:max-w-10/12 mx-auto">
         <div className="relative aspect-21/9 rounded-4xl overflow-hidden bg-gray-100">
           <div
             className="flex transition-transform duration-500 ease-in-out"
@@ -111,14 +150,25 @@ export function HeroSection() {
             ))}
           </div>
         </div>
+        <div className="grid grid-cols-5 gap-5">
+          {heroSquareBanners.map((banner, index) => (
+            <img
+              key={index}
+              src={banner.src}
+              alt={banner.alt}
+              className="rounded-4xl w-full h-auto object-cover"
+            />
+          ))}
+        </div>
       </div>
-       {/* <img
+
+      {/* <img
         src="/images/hero/marshall.png"
-        className="w-1/5 absolute top-10 right-10 rotate-15"
-      />
-       <img
+        className="w-1/5 absolute top-30 left-10 rotate-15"
+      /> */}
+      {/* <img
         src="/images/hero/switch.png"
-        className="w-1/6 absolute top-40 left-40 rotate-30"
+        className="hidden lg:block w-1/6 absolute top-40 right-30 rotate-30 drop-shadow-accent-soft"
       /> */}
     </section>
   );

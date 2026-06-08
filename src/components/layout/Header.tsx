@@ -49,7 +49,7 @@ export function Header() {
               <Input
                 placeholder="ค้นหาสินค้า เช่น MacBook, Gaming Mouse..."
                 variant="secondary"
-                className="bg-gray-100 focus:ring-2 focus:ring-primary-500 transition-all"
+                className="bg-gray-100"
               />
             </TextField>
           </div>
@@ -80,7 +80,7 @@ export function Header() {
               </Badge>
             </Badge.Anchor>
 
-            <Badge.Anchor >
+            <Badge.Anchor>
               <motion.div
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
@@ -110,7 +110,11 @@ export function Header() {
         {/* Mobile Search */}
         <div className="pb-4 md:hidden">
           <TextField className="w-full">
-            <Input placeholder="ค้นหาสินค้า..." variant="secondary" />
+            <Input
+              placeholder="ค้นหาสินค้า..."
+              variant="secondary"
+              className="bg-gray-100 "
+            />
           </TextField>
         </div>
       </div>

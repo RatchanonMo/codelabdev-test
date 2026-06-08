@@ -1,7 +1,7 @@
 "use client";
 
 import { products } from "@/lib/mock-data";
-import { Clock, Bolt, Zap } from "lucide-react";
+import { Clock, Zap } from "lucide-react";
 import { useEffect, useState } from "react";
 import { ProductCard } from "./ProductCard";
 
@@ -43,8 +43,8 @@ export function FlashSale() {
   const formatTime = (value: number) => value.toString().padStart(2, "0");
 
   return (
-    <section className="lg:max-w-11/12 mx-auto rounded-4xl p-20 bg-neutral-900">
-      <div>
+    <section id="flash-sale" aria-label="แฟลชเซล" className="lg:max-w-11/12 mx-auto lg:px-4">
+      <div className="lg:rounded-4xl px-4 py-10 lg:p-20 bg-neutral-900">
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-center justify-between mb-10 gap-6">
           <div className="flex items-center gap-3">
@@ -62,16 +62,16 @@ export function FlashSale() {
           </div>
 
           {/* Minimal Timer */}
-          <div className="flex items-center gap-2 text-white">
+          <div className="flex items-center gap-2 text-white bg-rose-500 px-4 py-1 rounded-full">
             <Clock className="h-4 w-4" />
-            <span className="font-mono text-sm">
+            <span className="font-mono text-xl font-bold">
               {formatTime(timeLeft.hours)}:{formatTime(timeLeft.minutes)}:{formatTime(timeLeft.seconds)}
             </span>
           </div>
         </div>
 
         {/* Products */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-6 text-white">
           {flashSaleProducts.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

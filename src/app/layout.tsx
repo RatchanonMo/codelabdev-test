@@ -8,7 +8,7 @@ const ibm = IBM_Plex_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: "TechHub - ช้อปปิ้งอุปกรณ์ไอที คุณภาพสูง ของแท้ 100%",
+  title: "klomm - ช้อปปิ้งอุปกรณ์ไอที คุณภาพสูง ของแท้ 100%",
   description: "ร้านค้าอุปกรณ์ไอทีที่เชื่อถือได้ สินค้าแท้ 100% จัดส่งทั่วไทยภายใน 24 ชม. ผ่อน 0% คืนสินค้าได้ 7 วัน รับประกันศูนย์ไทย",
   keywords: [
     "notebook",
@@ -33,20 +33,20 @@ export const metadata: Metadata = {
     "LG",
     "Logitech",
   ],
-  authors: [{ name: "TechHub Team" }],
-  creator: "TechHub",
-  publisher: "TechHub",
+  authors: [{ name: "klomm Team" }],
+  creator: "klomm",
+  publisher: "klomm",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL("https://techhub.example.com"),
+  metadataBase: new URL("https://klomm.example.com"),
   openGraph: {
-    title: "TechHub - ช้อปปิ้งอุปกรณ์ไอที คุณภาพสูง",
+    title: "klomm - ช้อปปิ้งอุปกรณ์ไอที คุณภาพสูง",
     description: "ร้านค้าอุปกรณ์ไอทีที่เชื่อถือได้ สินค้าแท้ 100% จัดส่งทั่วไทย",
-    url: "https://techhub.example.com",
-    siteName: "TechHub",
+    url: "https://klomm.example.com",
+    siteName: "klomm",
     locale: "th_TH",
     type: "website",
     images: [
@@ -54,13 +54,13 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "TechHub - ร้านค้าอุปกรณ์ไอที",
+        alt: "klomm - ร้านค้าอุปกรณ์ไอที",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TechHub - ช้อปปิ้งอุปกรณ์ไอที คุณภาพสูง",
+    title: "klomm - ช้อปปิ้งอุปกรณ์ไอที คุณภาพสูง",
     description: "ร้านค้าอุปกรณ์ไอทีที่เชื่อถือได้ สินค้าแท้ 100%",
     images: ["/og-image.jpg"],
   },

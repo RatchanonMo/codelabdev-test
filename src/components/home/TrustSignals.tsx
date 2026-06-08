@@ -31,7 +31,7 @@ const trustSignals = [
 
 export function TrustSignals() {
   return (
-    <section className="py-12 bg-white border-y border-gray-200">
+    <section id="trust" aria-label="ความน่าเชื่อถือ" className="py-12 bg-white border-y border-gray-200">
       <div className="lg:max-w-9/12 mx-auto px-4">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {trustSignals.map((signal) => (

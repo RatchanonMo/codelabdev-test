@@ -6,7 +6,7 @@ export function NewArrivals() {
   const newArrivals = products.filter((p) => p.badge === "new");
 
   return (
-    <section className="py-12">
+    <section id="new-arrivals" aria-label="สินค้ามาใหม่" className="py-12">
       <div className="lg:max-w-9/12 mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div className="flex items-center gap-3">

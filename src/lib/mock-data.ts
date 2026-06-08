@@ -87,7 +87,7 @@ export const categories: Category[] = [
     nameEn: "Gaming",
     icon: "🎮",
     image: "/images/categories/gaming.png",
-    slug: "gaming", 
+    slug: "gaming",
     amount: 95,
   },
   {
@@ -125,7 +125,7 @@ export const products: Product[] = [
     price: 42900,
     originalPrice: 54900,
     discount: 22,
-    image: "/images/categories/macbook.png",
+    image: "/images/products/alienware.png",
     category: "notebooks",
     rating: 4.8,
     reviews: 189,
@@ -140,7 +140,7 @@ export const products: Product[] = [
     price: 39900,
     originalPrice: 49900,
     discount: 20,
-    image: "/images/categories/macbook.png",
+    image: "/images/products/lg-monitor.png",
     category: "monitors",
     rating: 4.9,
     reviews: 145,
@@ -482,15 +482,38 @@ export const blogPosts: BlogPost[] = [
 
 export const heroImages = [
   {
-    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B4-775x375.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "สินค้าไอทีรุ่นใหม่ล่าสุด ราคาพิเศษ",
-  },
-  {
     src: "https://mediam.dotlife.store/media/wysiwyg/C3-775x375_1.jpg?auto=webp&format=pjpg&quality=85",
     alt: "อุปกรณ์เกมมิ่งครบเซ็ต สำหรับ gamers",
   },
   {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B4-775x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "สินค้าไอทีรุ่นใหม่ล่าสุด ราคาพิเศษ",
+  },
+  {
     src: "https://mediam.dotlife.store/media/wysiwyg/Banner-A2-775x375.jpg?auto=webp&format=pjpg&quality=85",
     alt: "จอภาพ Gaming ขนาดใหญ่ ความคมชัดสูง",
+  },
+];
+
+export const heroSquareBanners = [
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-C1-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "โปรโมชั่นพิเศษ 1",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B2-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "โปรโมชั่นพิเศษ 2",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/10-Banner-Web-Dotlife-Mar-B3-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "โปรโมชั่นพิเศษ 3",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B1-375x375.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "โปรโมชั่นพิเศษ 4",
+  },
+  {
+    src: "https://mediam.dotlife.store/media/wysiwyg/A1-375x375_1.jpg?auto=webp&format=pjpg&quality=85",
+    alt: "โปรโมชั่นพิเศษ 5",
   },
 ];
