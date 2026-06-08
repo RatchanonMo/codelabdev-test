@@ -1,13 +1,13 @@
 "use client";
 
-import { Shield, Truck, CreditCard, RotateCw } from "lucide-react";
+import { Truck, CreditCard, RotateCw, ShieldCheck } from "lucide-react";
 
 const trustSignals = [
   {
     id: "1",
     title: "ของแท้ 100%",
     description: "รับประกันสินค้าแท้",
-    icon: Shield,
+    icon: ShieldCheck,
   },
   {
     id: "2",
@@ -31,22 +31,19 @@ const trustSignals = [
 
 export function TrustSignals() {
   return (
-    <section className="bg-white border-y border-gray-200">
-      <div className="container mx-auto px-4 py-6">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+    <section className="py-12 bg-white border-y border-gray-200">
+      <div className="max-w-9/12 mx-auto px-4">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
           {trustSignals.map((signal) => (
-            <div
-              key={signal.id}
-              className="flex items-center gap-3 md:gap-4"
-            >
-              <div className="flex items-center justify-center w-10 h-10 md:w-12 md:h-12 bg-green-100 rounded-full shrink-0">
-                <signal.icon className="h-5 w-5 md:h-6 md:w-6 text-green-600" />
+            <div key={signal.id} className="flex flex-col items-center text-center gap-3">
+              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary/10">
+                <signal.icon className="h-6 w-6 text-primary" />
               </div>
-              <div className="min-w-0">
-                <p className="font-semibold text-sm md:text-base text-foreground">
+              <div>
+                <p className="font-semibold text-base text-foreground">
                   {signal.title}
                 </p>
-                <p className="text-xs text-default-600 hidden md:block">
+                <p className="text-sm text-default-500 mt-1">
                   {signal.description}
                 </p>
               </div>

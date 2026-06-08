@@ -3,7 +3,6 @@ import { Product } from "@/lib/mock-data";
 import { formatPrice } from "@/lib/utils";
 import { Button, Card, Chip } from "@heroui/react";
 import { Heart, ShoppingCart, Star } from "lucide-react";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import { useState } from "react";
 
@@ -21,9 +20,9 @@ export function ProductCard({ product }: ProductCardProps) {
       viewport={{ once: true }}
       transition={{ duration: 0.4 }}
     >
-      <Link href={`/product/${product.id}`} className="space-y-3 block">
-        <Card className="bg-gray-100 shadow-none overflow-hidden group transition-all duration-300 hover:-translate-y-2 ">
-          <div className="relative overflow-hidden bg-default-100 ">
+      <div className="space-y-3">
+        <Card className="bg-gray-100 shadow-none overflow-hidden group transition-all duration-300 hover:-translate-y-2">
+          <div className="relative overflow-hidden bg-default-100">
             <motion.img
               src={product.image}
               alt={product.name}
@@ -53,9 +52,7 @@ export function ProductCard({ product }: ProductCardProps) {
 
             {/* Wishlist Button */}
             <motion.button
-              onClick={(e) => {
-                e.preventDefault();
-                e.stopPropagation();
+              onClick={() => {
                 setIsWishlisted(!isWishlisted);
                 console.log("Add to wishlist:", product.id);
               }}
@@ -96,7 +93,7 @@ export function ProductCard({ product }: ProductCardProps) {
             </Button>
           </motion.div>
         </div>
-      </Link>
+      </div>
     </motion.div>
   );
 }

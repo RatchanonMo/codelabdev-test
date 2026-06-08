@@ -10,23 +10,56 @@ import { CustomerReviews } from "@/components/home/CustomerReviews";
 import { Newsletter } from "@/components/home/Newsletter";
 import { BlogSection } from "@/components/home/BlogSection";
 import Brands from "@/components/home/Brands";
+import { StructuredData } from "@/components/seo/StructuredData";
 
 export default function Home() {
   return (
     <>
+      <StructuredData />
       <Header />
 
       <main>
-        <HeroSection />
-        {/* <TrustSignals /> */}
-        <Categories />
-        {/* <FlashSale /> */}
-        <BestSellers />
-        <NewArrivals />
-        <Brands />
-        <CustomerReviews />
-        <BlogSection/>
-        <Newsletter />
+        <article>
+          <section id="hero">
+            <HeroSection />
+          </section>
+
+          <section id="trust" aria-label="ความน่าเชื่อถือ">
+            <TrustSignals />
+          </section>
+
+          <section id="categories" aria-label="หมวดหมู่สินค้า">
+            <Categories />
+          </section>
+
+          <section id="flash-sale" aria-label="แฟลชเซล">
+            <FlashSale />
+          </section>
+
+          <section id="bestsellers" aria-label="สินค้าขายดี">
+            <BestSellers />
+          </section>
+
+          <section id="new-arrivals" aria-label="สินค้ามาใหม่">
+            <NewArrivals />
+          </section>
+
+          <section id="brands" aria-label="แบรนด์ที่เรานำเสนอ">
+            <Brands />
+          </section>
+
+          <section id="reviews" aria-label="รีวิวลูกค้า">
+            <CustomerReviews />
+          </section>
+
+          <section id="blog" aria-label="บทความแนะนำ">
+            <BlogSection />
+          </section>
+
+          <section id="newsletter" aria-label="สมัครรับจดหมายข่าว">
+            <Newsletter />
+          </section>
+        </article>
       </main>
 
       <Footer />

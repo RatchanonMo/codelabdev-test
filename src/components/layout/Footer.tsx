@@ -1,7 +1,15 @@
-"use client"
+"use client";
 import Link from "next/link";
 import { Separator } from "@heroui/react";
 import { motion } from "framer-motion";
+import {
+  Headphones,
+  Package,
+  ArrowLeftRight,
+  ShieldCheck,
+  CreditCard,
+  Truck,
+} from "lucide-react";
 
 export function Footer() {
   const socialLinks = [
@@ -9,6 +17,20 @@ export function Footer() {
     { name: "Twitter", icon: "𝕏", href: "#" },
     { name: "LinkedIn", icon: "in", href: "#" },
     { name: "YouTube", icon: "yt", href: "#" },
+  ];
+
+  const customerService = [
+    { name: "ศูนย์ช่วยเหลือ", icon: Headphones, href: "/help" },
+    { name: "ติดตามสินค้า", icon: Package, href: "/track-order" },
+    { name: "การคืนสินค้า", icon: ArrowLeftRight, href: "/return" },
+    { name: "การรับประกัน", icon: ShieldCheck, href: "/warranty" },
+  ];
+
+  const about = [
+    { name: "เกี่ยวกับ Klomm", href: "/about" },
+    { name: "ร่วมงานกับเรา", href: "/careers" },
+    { name: "นโยบายความเป็นส่วนตัว", href: "/privacy" },
+    { name: "เงื่อนไขการใช้งาน", href: "/terms" },
   ];
 
   return (
@@ -59,40 +81,22 @@ export function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.1 }}
           >
-            <h3 className="font-semibold mb-4">บริการลูกค้า</h3>
+            <h3 className="font-semibold mb-4 flex items-center gap-2">
+              <Headphones className="h-4 w-4" />
+              บริการลูกค้า
+            </h3>
             <ul className="space-y-2 text-sm text-gray-600">
-              <li>
-                <Link
-                  href="/help"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  ศูนย์ช่วยเหลือ
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/track-order"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  ติดตามสินค้า
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/return"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  การคืนสินค้า
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/warranty"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  การรับประกัน
-                </Link>
-              </li>
+              {customerService.map((item) => (
+                <li key={item.name}>
+                  <Link
+                    href={item.href}
+                    className="hover:text-foreground transition-colors flex items-center gap-2 hover:translate-x-1"
+                  >
+                    {item.icon && <item.icon className="h-3 w-3" />}
+                    {item.name}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </motion.div>
 
@@ -105,38 +109,16 @@ export function Footer() {
           >
             <h3 className="font-semibold mb-4">เกี่ยวกับเรา</h3>
             <ul className="space-y-2 text-sm text-gray-600">
-              <li>
-                <Link
-                  href="/about"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  เกี่ยวกับ Klomm
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/careers"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  ร่วมงานกับเรา
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/privacy"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  นโยบายความเป็นส่วนตัว
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/terms"
-                  className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
-                >
-                  เงื่อนไขการใช้งาน
-                </Link>
-              </li>
+              {about.map((item) => (
+                <li key={item.name}>
+                  <Link
+                    href={item.href}
+                    className="hover:text-foreground transition-colors inline-block hover:translate-x-1"
+                  >
+                    {item.name}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </motion.div>
 
@@ -147,7 +129,10 @@ export function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
           >
-            <h3 className="font-semibold mb-4">ชำระเงิน</h3>
+            <h3 className="font-semibold mb-4 flex items-center gap-2">
+              <CreditCard className="h-4 w-4" />
+              ชำระเงิน
+            </h3>
             <div className="grid grid-cols-3 gap-2">
               {["Visa", "Master", "JCB", "Prompt", "True", "K"].map((method, i) => (
                 <motion.div
@@ -172,7 +157,10 @@ export function Footer() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.35 }}
           >
-            <h3 className="font-semibold mb-4">จัดส่งโดย</h3>
+            <h3 className="font-semibold mb-4 flex items-center gap-2">
+              <Truck className="h-4 w-4" />
+              จัดส่งโดย
+            </h3>
             <div className="grid grid-cols-2 gap-2">
               {["Kerry", "Flash", "J&T", "EMS"].map((shipper, i) => (
                 <motion.div

@@ -4,7 +4,6 @@ import { blogPosts } from "@/lib/mock-data";
 import { Card, Chip } from "@heroui/react";
 import { motion } from "framer-motion";
 import { ArrowRight, BookOpen, Calendar, Clock } from "lucide-react";
-import Link from "next/link";
 
 export function BlogSection() {
   const featuredPost = blogPosts.find((post) => post.featured);
@@ -26,13 +25,10 @@ export function BlogSection() {
               </p>
             </div>
           </div>
-          <Link
-            href="/blog"
-            className="text-sm font-medium text-primary hover:text-primary-600 transition-colors flex items-center gap-1 group"
-          >
+          <div className="text-sm font-medium text-primary flex items-center gap-1 group cursor-not-allowed opacity-50">
             ดูทั้งหมด
-            <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
-          </Link>
+            <ArrowRight className="h-4 w-4" />
+          </div>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -45,7 +41,7 @@ export function BlogSection() {
               transition={{ duration: 0.5 }}
               className="md:col-span-2 lg:col-span-2"
             >
-              <Link href="" className="block h-full">
+              <div className="block h-full">
                 <Card className="h-full shadow-none bg-gray-50">
                   <div className="md:flex h-full">
                     {/* Image */}
@@ -53,7 +49,7 @@ export function BlogSection() {
                       <img
                         src={featuredPost.image}
                         alt={featuredPost.title}
-                        className="w-full h-full object-cover rounded-3xl group-hover:scale-105 transition-transform duration-500"
+                        className="w-full h-full object-cover rounded-3xl"
                       />
                       <div className="absolute top-4 left-4 z-10">
                         <Chip className="bg-foreground text-white" size="lg">
@@ -72,7 +68,7 @@ export function BlogSection() {
                         </div>
                       </div>
 
-                      <h3 className="text-2xl font-bold text-foreground mb-2 line-clamp-2 hover:text-primary transition-colors">
+                      <h3 className="text-2xl font-bold text-foreground mb-2 line-clamp-2">
                         {featuredPost.title}
                       </h3>
 
@@ -92,7 +88,7 @@ export function BlogSection() {
                     </div>
                   </div>
                 </Card>
-              </Link>
+              </div>
             </motion.div>
           )}
 
@@ -105,14 +101,14 @@ export function BlogSection() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
             >
-              <Link href="" className="block h-full">
+              <div className="block h-full">
                 <Card className="h-full shadow-none bg-gray-50">
                   {/* Image */}
                   <div className="relative aspect-4/3 overflow-hidden">
                     <img
                       src={post.image}
                       alt={post.title}
-                      className="w-full h-full object-cover rounded-3xl group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover rounded-3xl"
                     />
                     <div className="absolute top-4 left-4 z-10">
                       <Chip className="bg-foreground text-white" size="lg">
@@ -128,7 +124,7 @@ export function BlogSection() {
                       {post.date}
                     </div>
 
-                    <h3 className="text-xl font-bold text-foreground mb-2 line-clamp-2 hover:text-primary transition-colors">
+                    <h3 className="text-xl font-bold text-foreground mb-2 line-clamp-2">
                       {post.title}
                     </h3>
 
@@ -142,7 +138,7 @@ export function BlogSection() {
                     </div>
                   </div>
                 </Card>
-              </Link>
+              </div>
             </motion.div>
           ))}
         </div>

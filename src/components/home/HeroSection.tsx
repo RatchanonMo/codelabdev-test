@@ -3,27 +3,27 @@
 const heroImages = [
   {
     src: "https://mediam.dotlife.store/media/wysiwyg/A1-375x375_1.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "Product 1",
+    alt: "สินค้าไอทีรุ่นใหม่ล่าสุด ราคาพิเศษ",
   },
   {
     src: "https://mediam.dotlife.store/media/wysiwyg/Banner-B2-375x375.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "Product 2",
+    alt: "อุปกรณ์เกมมิ่งครบเซ็ต สำหรับ gamers",
   },
   {
     src: "https://mediam.dotlife.store/media/wysiwyg/Banner-C1-375x375.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "Product 3",
+    alt: "จอภาพ Gaming ขนาดใหญ่ ความคมชัดสูง",
   },
   {
     src: "https://mediam.dotlife.store/media/wysiwyg/C3-775x375_1.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "Product 6",
+    alt: "เซ็ตอุปกรณ์คอมพิวเตอร์ ครบชุด",
   },
   {
     src: "https://mediam.dotlife.store/media/wysiwyg/C2-375x375_1.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "Product 4",
+    alt: "คีย์บอร์ดและเมาส์เกมมิ่ง สำหรับคนรักเกม",
   },
   {
     src: "https://mediam.dotlife.store/media/wysiwyg/Banner-A3-375x375.jpg?auto=webp&format=pjpg&quality=85",
-    alt: "Product 5",
+    alt: "หูฟังไร้สาย คุณภาพเสียงระดับโปร",
   },
 ];
 
