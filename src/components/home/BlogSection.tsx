@@ -13,13 +13,13 @@ export function BlogSection() {
     <section id="blog" aria-label="บทความแนะนำ" className="py-20 bg-default-50">
       <div className="lg:max-w-9/12 mx-auto px-4">
         {/* Header */}
-        <div className="flex items-center justify-between mb-8">
-          <div className="flex items-center gap-3">
+        <div className="flex items-start justify-between mb-8">
+          <div className="flex items-start gap-3">
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10">
               <BookOpen className="size-7 text-primary" />
             </div>
             <div>
-              <h2 className="text-4xl font-bold">บทความแนะนำ</h2>
+              <h2 className="text-3xl lg:text-4xl font-bold">บทความ</h2>
               <p className="text-base text-default-500 mt-1">
                 บทความและไกด์สำหรับคุณ
               </p>

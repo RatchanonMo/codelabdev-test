@@ -8,13 +8,13 @@ export function NewArrivals() {
   return (
     <section id="new-arrivals" aria-label="สินค้ามาใหม่" className="py-12">
       <div className="lg:max-w-9/12 mx-auto px-4">
-        <div className="flex items-center justify-between mb-8">
-          <div className="flex items-center gap-3">
+        <div className="flex items-start justify-between mb-8">
+          <div className="flex items-start gap-3">
             <div className="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10">
               <Sparkles className="size-7 text-primary" />
             </div>
             <div>
-              <h2 className="text-4xl font-bold">สินค้ามาใหม่</h2>
+              <h2 className="text-3xl lg:text-4xl font-bold">สินค้ามาใหม่</h2>
               <p className="text-base text-default-500 mt-1">
                 สินค้าใหม่ล่าสุดที่นี่ก่อนใคร
               </p>

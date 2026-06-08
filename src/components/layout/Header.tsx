@@ -85,7 +85,7 @@ export function Header() {
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <Button isIconOnly variant="ghost" size="lg">
+                <Button className="hidden md:block" isIconOnly variant="ghost" size="lg">
                   <ShoppingCart className="h-5 w-5" />
                 </Button>
               </motion.div>
@@ -94,12 +94,12 @@ export function Header() {
               </Badge>
             </Badge.Anchor>
 
-            <Dropdown className="hidden md:block">
+            <Dropdown >
               <motion.div
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <Button isIconOnly variant="ghost" size="lg">
+                <Button className="hidden md:block" isIconOnly variant="ghost" size="lg">
                   <User className="h-5 w-5" />
                 </Button>
               </motion.div>

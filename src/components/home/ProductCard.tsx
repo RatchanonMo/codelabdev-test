@@ -92,9 +92,9 @@ export function ProductCard({ product }: ProductCardProps) {
             <Button
               isIconOnly
               size="lg"
-              className="bg-foreground text-white rounded-full size-12"
+              className="bg-foreground text-white rounded-full size-9 md:size-12"
             >
-              <ShoppingCart className="h-4 w-4" />
+              <ShoppingCart className="size-3 lg:size-4" />
             </Button>
           </motion.div>
         </div>

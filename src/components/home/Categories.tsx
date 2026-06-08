@@ -54,8 +54,8 @@ export function Categories() {
                   className={span === 2 ? "col-span-2" : ""}
                 >
                   <Card className="group p-0 rounded-3xl flex bg-gray-100 h-full flex-col shadow-none gap-2 transition-all duration-300 hover:-translate-y-2 min-h-60">
-                    <Card.Title className="absolute top-10 left-10 z-10 group-hover:scale-110 transition-transform duration-300">
-                      <p className="text-2xl font-semibold text-foreground ">
+                    <Card.Title className="absolute top-5 lg:top-10 left-5 lg:left-10 z-10 group-hover:scale-110 transition-transform duration-300">
+                      <p className="text-lg lg:text-2xl font-semibold text-foreground ">
                         {category.name}
                       </p>
                       <Chip className="bg-foreground text-white">
